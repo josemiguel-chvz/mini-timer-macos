@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:timer_app}",
+            "name": "Debug timer_app",
+            "program": "${workspaceFolder:timer_app}/.build/debug/timer_app",
+            "preLaunchTask": "swift: Build Debug timer_app"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:timer_app}",
+            "name": "Release timer_app",
+            "program": "${workspaceFolder:timer_app}/.build/release/timer_app",
+            "preLaunchTask": "swift: Build Release timer_app"
+        }
+    ]
+}

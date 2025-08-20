@@ -1,0 +1,8 @@
+{
+    "swift.path": "/usr/bin/swift",
+    "swift.buildPath": ".build",
+    "swift.disableSwiftLanguageService": false,
+    "files.associations": {
+        "*.swift": "swift"
+    }
+}
